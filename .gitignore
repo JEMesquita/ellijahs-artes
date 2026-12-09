@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+client/dist/
+functions/node_modules/
+.env
+.env.*
+!.env.example
+client/.env.local
+.firebase/
+/.firebaserc
+service-account*.json
+*.log
