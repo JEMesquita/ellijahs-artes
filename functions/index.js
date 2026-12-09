@@ -50,4 +50,4 @@ app.post('/api/payments/webhook', async (req, res) => {
     return res.sendStatus(200);
   } catch (e) { console.error('Webhook validation:', e); return res.sendStatus(500); }
 });
-export const api = onRequest({ secrets: [MP_ACCESS_TOKEN], cors: true }, app);
+export const api = onRequest({ region: 'southamerica-east1', secrets: [MP_ACCESS_TOKEN], cors: true }, app);
